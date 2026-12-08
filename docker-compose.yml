@@ -1,0 +1,24 @@
+services:
+  opencart:
+    build: .
+    container_name: opencart-web
+    ports:
+      - "127.0.0.1:8080:80"
+    volumes:
+      - ./opencart/upload:/var/www/html
+    depends_on:
+      - db
+
+  db:
+    image: mysql:5.7
+    container_name: opencart-db
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: opencart
+      MYSQL_USER: opencart
+      MYSQL_PASSWORD: opencartpassword
+    volumes:
+      - opencart_db:/var/lib/mysql
+
+volumes:
+  opencart_db:

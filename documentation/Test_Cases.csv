@@ -1,0 +1,21 @@
+ID,Scenario,Expected outcome,Actual outcome,Status
+TC01,Valid registration,Account created,,Not run
+TC02,Invalid email,Invalid email rejected,,Not run
+TC03,Duplicate email,Duplicate rejected,,Not run
+TC04,Empty required names,Required fields rejected,,Not run
+TC05,Password length 3,Password rejected,,Not run
+TC06,Password length 4,Account created,,Not run
+TC07,Valid login,My Account displayed,,Not run
+TC08,Wrong password,Warning displayed,,Not run
+TC09,Empty login,Warning displayed,,Not run
+TC10,Logout,Logout confirmed,,Not run
+TC11,Existing product,Matching product displayed,,Not run
+TC12,Missing product,No products message,,Not run
+TC13,Empty search,Search page with empty input,,Not run
+TC14,Product details,Product and add button displayed,,Not run
+TC15,Add cart,Product in cart,,Not run
+TC16,Update quantity,Quantity equals 2,,Not run
+TC17,Remove cart,Empty cart message,,Not run
+TC18,Cart calculation,Line total equals unit price times quantity,,Not run
+TC19,Checkout entry,Checkout displayed,,Not run
+TC20,Customer journey through checkout entry,Registration login cart and checkout entry succeed,,Not run

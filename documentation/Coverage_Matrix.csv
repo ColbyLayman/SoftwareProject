@@ -1,0 +1,7 @@
+Feature,Test IDs,Execution status,PHP executable lines,PHP covered lines
+Registration,TC01–TC06,Not run,,
+Login/logout,TC07–TC10,Not run,,
+Search/product,TC11–TC14,Not run,,
+Cart,TC15–TC18,Not run,,
+Checkout entry,TC19–TC20,Not run,,
+Order confirmation,Not implemented,Not run,,
